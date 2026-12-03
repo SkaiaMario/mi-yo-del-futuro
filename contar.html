@@ -3,161 +3,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #f5f5f5;
-        }
-        main {
-            max-width: 700px;
-            margin: 40px auto;
-            padding: 20px;
-        }
-        h1 {
-            font-size: 32px;
-            color: #222;
-            text-align: center;
-        }
-        p {
-            color: #555;
-            line-height: 1.5;
-        }
-        label {
-            font-weight: bold;
-            display: block;
-            margin-bottom: 8px;
-        }
-        input,
-        textarea,
-        select {
-            width: 100%;
-            box-sizing: border-box;
-            padding: 10px;
-            font-size: 16px;
-            border: 1px solid #ccc;
-            border-radius: 6px;
-            margin-bottom: 15px;
-        }
-        textarea {
-            min-height: 120px;
-        }
-        button {
-            padding: 12px 20px;
-            font-size: 16px;
-            background-color: #222;
-            color: white;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-        }
-    </style>
+    <title>Contar mi experiencia — Mi Yo del Futuro</title>
+    <meta name="description" content="Cuéntanos qué ocurrió, con tus propias palabras. Aquí te escuchamos, no te cuestionamos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <header class="site">
+        <p class="eyebrow">Un archivo de lo inexplicable</p>
+        <h1><a href="index.html">Mi Yo del Futuro</a></h1>
+        <nav class="top">
+            <a href="index.html">Inicio</a>
+            <a href="experiencias.html">Experiencias</a>
+            <a href="contar.html" class="active">Contar mi experiencia</a>
+        </nav>
+    </header>
     <main>
-        <h1>Contar mi experiencia</h1>
-        <p>Cuéntanos qué ocurrió, con tus propias palabras.</p>
+        <section class="hero">
+            <h2>Contar mi experiencia</h2>
+            <p>Cuéntanos qué ocurrió, con tus propias palabras.</p>
+            <p>Antes de publicarse, tu historia pasa por nuestros ojos. Si autorizas usarla para el libro, la reservamos para el libro.</p>
+        </section>
+
         <form action="https://submit-form.com/defViP7ZM" method="POST">
-            <label>¿En qué idioma quieres compartir tu experiencia?</label>
-            <select name="idioma" required>
-                <option value="">Selecciona una opción</option>
-                <option>Español</option>
-                <option>English</option>
-                <option>Français</option>
-                <option>Deutsch</option>
-            </select>
-            <br><br>    
-            <label>¿Cómo quieres aparecer?</label>
-            <select name="aparicion" required>
-                <option value="">Selecciona una opción</option>
-                <option>Anónimo</option>
-                <option>Pseudónimo</option>
-                <option>Nombre completo</option>
-                <option>Solo nombre</option>
-            </select>
-            <br><br>
-            <label>Nombre o pseudónimo que quieres mostrar:</label>
-            <input type="text" name="nombre_mostrado" style="display: none;">
-            <br><br>
-            <label>Si quieres que podamos contactarte, puedes dejarnos un correo electrónico.</label>
-            <input type="email" name="correo">
-            <br><br>           
-            <label>¿Había otras personas presentes y qué percibieron?</label>
-            <textarea name="testigos"></textarea>
-            <br><br>  
-            <label>¿Qué tipo de experiencia quieres compartir?</label>
-            <select name="tipo" required>
-                <option value="">Selecciona una opción</option>
-                <option>Memorias</option>
-                <option>Sueños</option>
-                <option>Déjà vu</option>
-                <option>Coincidencias</option>
-                <option>Encuentros</option>
-                <option>Apariciones</option>
-                <option>Tiempo</option>
-                <option>Infancia</option>
-                <option>Percepciones</option>
-                <option>Otro</option>
-            </select>
-            <br><br>
-            <label>¿Qué edad tienes actualmente?</label>
-            <input type="number" name="edad_actual">
-            <br><br>
-            <label>¿Qué edad tenías cuando ocurrió?</label>
-            <input type="number" name="edad_evento">
-            <br><br>
-            <label>¿Dónde ocurrió?</label>
-            <input type="text" name="lugar">
-            <br><br>
-            <label>¿Cuándo ocurrió aproximadamente?</label>
-            <input type="text" name="fecha_aproximada">
-            <br><br>
-            <label>Cuéntanos qué ocurrió, con tus propias palabras:</label>
-            <textarea name="experiencia" required></textarea>
-            <br><br>
-            <label>¿Cuándo comenzaste a pensar que lo ocurrido era inexplicable?</label>
-            <textarea name="momento_inexplicable"></textarea>
-            <br><br>
-            <label>¿Hay algo más que quieras agregar?</label>
-            <textarea name="informacion_adicional"></textarea>
-            <br><br>
-            <label>¿Tienes algún material adicional relacionado con tu experiencia?</label>
-            <select name="material" required>
-            <option value="">Selecciona una opción</option>
-            <option>Fotografía</option>
-            <option>Video</option>
-            <option>Audio</option>
-            <option>Documento</option>
-            <option>Otro</option>
-            <option>Ninguno</option>
-            </select>
-            <br><br>
-            <label>¿Qué autorizas que hagamos con tu experiencia?</label>
-            <select name="autorizacion" required>
-                <option value="">Selecciona una opción</option>
-                <option>Publicar en el archivo público</option>
-                <option>Considerarla para el libro</option>
-                <option>Publicar en el archivo y considerarla para el libro</option>
-                <option>No autorizo publicación ni uso para el libro</option>
-            </select>
-            <br><br>
-            <label>¿Autorizas correcciones de redacción sin cambiar el sentido de tu experiencia?</label>
-            <select name="edicion" required>
-                <option value="">Selecciona una opción</option>
-                <option>Sí, autorizo</option>
-                <option>No autorizo</option>
-            </select>
-            <br><br>
-            <label>Confirmo que las opciones que he seleccionado reflejan mi autorización sobre el uso de esta experiencia.</label>
-            <input type="checkbox" name="confirmacion_autorizacion" required>
-            <br><br>
-            <label>Confirmo que la experiencia que comparto corresponde a mi propio relato y que la información proporcionada es correcta según mi conocimiento.</label>
-            <input type="checkbox" name="confirmacion_relato" required>
-            <br><br>
+            <fieldset>
+                <legend>Cómo quieres aparecer</legend>
+                <label>¿En qué idioma quieres compartir tu experiencia?</label>
+                <select name="idioma" required>
+                    <option value="">Selecciona una opción</option>
+                    <option>Español</option>
+                    <option>English</option>
+                    <option>Français</option>
+                    <option>Deutsch</option>
+                </select>
+                <label>¿Cómo quieres aparecer?</label>
+                <select name="aparicion" required>
+                    <option value="">Selecciona una opción</option>
+                    <option>Anónimo</option>
+                    <option>Pseudónimo</option>
+                    <option>Nombre completo</option>
+                    <option>Solo nombre</option>
+                </select>
+                <label>Nombre o pseudónimo que quieres mostrar:</label>
+                <input type="text" name="nombre_mostrado" style="display: none;">
+                <label>Si quieres que podamos contactarte, puedes dejarnos un correo electrónico.</label>
+                <input type="email" name="correo">
+                <label>¿Había otras personas presentes y qué percibieron?</label>
+                <textarea name="testigos"></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Tu experiencia</legend>
+                <label>¿Qué tipo de experiencia quieres compartir?</label>
+                <select name="tipo" required>
+                    <option value="">Selecciona una opción</option>
+                    <option>Memorias</option>
+                    <option>Sueños</option>
+                    <option>Déjà vu</option>
+                    <option>Coincidencias</option>
+                    <option>Encuentros</option>
+                    <option>Apariciones</option>
+                    <option>Tiempo</option>
+                    <option>Infancia</option>
+                    <option>Percepciones</option>
+                    <option>Otro</option>
+                </select>
+                <label>¿Qué edad tienes actualmente?</label>
+                <input type="number" name="edad_actual">
+                <label>¿Qué edad tenías cuando ocurrió?</label>
+                <input type="number" name="edad_evento">
+                <label>¿Dónde ocurrió?</label>
+                <input type="text" name="lugar">
+                <label>¿Cuándo ocurrió aproximadamente?</label>
+                <input type="text" name="fecha_aproximada">
+                <label>Cuéntanos qué ocurrió, con tus propias palabras:</label>
+                <textarea name="experiencia" required></textarea>
+                <label>¿Cuándo comenzaste a pensar que lo ocurrido era inexplicable?</label>
+                <textarea name="momento_inexplicable"></textarea>
+                <label>¿Hay algo más que quieras agregar?</label>
+                <textarea name="informacion_adicional"></textarea>
+                <label>¿Tienes algún material adicional relacionado con tu experiencia?</label>
+                <select name="material" required>
+                    <option value="">Selecciona una opción</option>
+                    <option>Fotografía</option>
+                    <option>Video</option>
+                    <option>Audio</option>
+                    <option>Documento</option>
+                    <option>Otro</option>
+                    <option>Ninguno</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Autorización</legend>
+                <label>¿Qué autorizas que hagamos con tu experiencia?</label>
+                <select name="autorizacion" required>
+                    <option value="">Selecciona una opción</option>
+                    <option>Publicar en el archivo público</option>
+                    <option>Considerarla para el libro</option>
+                    <option>Publicar en el archivo y considerarla para el libro</option>
+                    <option>No autorizo publicación ni uso para el libro</option>
+                </select>
+                <label>¿Autorizas correcciones de redacción sin cambiar el sentido de tu experiencia?</label>
+                <select name="edicion" required>
+                    <option value="">Selecciona una opción</option>
+                    <option>Sí, autorizo</option>
+                    <option>No autorizo</option>
+                </select>
+                <label class="check"><input type="checkbox" name="confirmacion_autorizacion" required> Confirmo que las opciones que he seleccionado reflejan mi autorización sobre el uso de esta experiencia.</label>
+                <label class="check"><input type="checkbox" name="confirmacion_relato" required> Confirmo que la experiencia que comparto corresponde a mi propio relato y que la información proporcionada es correcta según mi conocimiento.</label>
+            </fieldset>
+
             <button>Enviar experiencia</button>
         </form>
-        <a href="index.html">Volver al inicio</a>
+        <p style="text-align:center; margin-top: 22px;"><a href="index.html">Volver al inicio</a></p>
     </main>
+    <footer>
+        Mi Yo del Futuro · Un lugar donde te escuchan, no te cuestionan.
+    </footer>
 <script>
 const aparicion = document.querySelector('select[name="aparicion"]');
 const nombreMostrado = document.querySelector('input[name="nombre_mostrado"]');
@@ -165,8 +130,7 @@ aparicion.addEventListener('change', function() {
     if (aparicion.value === 'Anónimo') {
         nombreMostrado.style.display = 'none';
         nombreMostrado.required = false;
-    }
-    else {
+    } else {
         nombreMostrado.style.display = 'block';
         nombreMostrado.required = true;
     }
@@ -174,7 +138,7 @@ aparicion.addEventListener('change', function() {
 if (aparicion.value === 'Anónimo') {
     nombreMostrado.style.display = 'none';
     nombreMostrado.required = false;
-}  
+}
 </script>
 </body>
 </html>
